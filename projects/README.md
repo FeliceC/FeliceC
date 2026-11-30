@@ -14,6 +14,12 @@ Website for a psychotherapist, bilingual, with articles and an admin panel where
 
 # Personal projects
 
+## [SFCC Arcana](https://felicec.github.io/sfcc-arcana/)
+
+Self-hosted, open source manager for Salesforce Commerce Cloud site preferences: every change keeps its history and author, goes through approvals before it's published, and secrets stay encrypted. Early development.
+
+`NestJS` `React` `PostgreSQL` `Drizzle` `Docker` · Open source (AGPL-3.0) · [source](https://github.com/FeliceC/sfcc-arcana)
+
 ## [Quote-o-matics](https://www.quote-o-matics.cloud/)
 
 SaaS to create quotes, share them via link and collect digital signatures. Rich-text editor, PDF generation, client dashboard, Google Drive integration.
