@@ -12,21 +12,21 @@ Website for a psychotherapist, bilingual, with articles and an admin panel where
 
 `Next.js` `TypeScript` `Neon` `Drizzle` `Tiptap`
 
+## [Dott. Ugo Walter Monacò](https://www.drugowaltermonacopsicoterapeuta.it/)
+
+Website for a psychotherapist in Potenza, with pages on anxiety and panic attacks, therapeutic methods and a spam-protected contact form. Cookie-free analytics.
+
+`Astro` `TypeScript` `Cloudflare Workers` `Resend`
+
 # Personal projects
 
-## [SFCC Arcana](https://felicec.github.io/sfcc-arcana/)
+## [SFCC Arcana](https://arcana.felicecaricati.com/)
 
 Self-hosted, open source manager for Salesforce Commerce Cloud site preferences: every change keeps its history and author, goes through approvals before it's published, and secrets stay encrypted. Early development.
 
 `NestJS` `React` `PostgreSQL` `Drizzle` `Docker` · Open source (AGPL-3.0) · [source](https://github.com/FeliceC/sfcc-arcana)
 
-## [Quote-o-matics](https://www.quote-o-matics.cloud/)
-
-SaaS to create quotes, share them via link and collect digital signatures. Rich-text editor, PDF generation, client dashboard, Google Drive integration.
-
-`Next.js` `TypeScript` `Supabase` `Tiptap`
-
-## [ATECO Codex](https://felicec.github.io/ateco_codes/)
+## [ATECO Codex](https://ateco.felicecaricati.com/)
 
 The 2,723 Italian ATECO 2025 business codes, classified with profitability coefficients. Searchable, filterable, ready to import into PostgreSQL.
 
@@ -38,19 +38,13 @@ Wedding websites for couples who don't want to deal with a site builder. They ch
 
 `Next.js` `TypeScript` `Neon` `Drizzle`
 
-## [Scoped Component Importer](https://felicec.github.io/html-scoped-component-importer/)
+## [Scoped Component Importer](https://scoped.felicecaricati.com/)
 
 An open source library that brings parts of an HTML page to life without adopting a framework: mark an element and its code loads on its own. Try it in the interactive demo.
 
 `TypeScript` `GitHub Pages` · Open source (MIT) · [source](https://github.com/FeliceC/html-scoped-component-importer) · [npm](https://www.npmjs.com/package/html-scoped-component-importer)
 
 # Just for fun
-
-## [Spray](https://spray-rvap.vercel.app/)
-
-A tongue-in-cheek climbing oracle: upload a photo of your route and get a frameable certificate of gloriously useless beta.
-
-`SvelteKit` `TypeScript` `Vitest`
 
 ## [The Other Side](https://www.felicecaricati.com/en/dungeon)
 
